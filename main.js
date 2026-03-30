@@ -26,11 +26,10 @@
     hero: {
       kicker: "AVAILABLE FOR OPPORTUNITIES",
       label: "[ HELLO, I'M ]",
-      name: "ROSSOUWMARITZ",
-      displayName: "Rossouw Maritz",
+      name: "ROSSOUW MARITZ",
       roleLine: "Senior Software Engineer",
       leadHtml:
-        "Senior Software Engineer with <strong>10+ years</strong> shipping backend systems in fintech, crypto, and telecommunications — from <strong>high-traffic USSD</strong> and <strong>remittance</strong> to <strong>exchange integrations</strong> and <strong>fraud mitigation</strong>. Technical lead experience from architecture through production.",
+        "<strong>10+ years</strong> building backend systems in <strong>fintech</strong>, <strong>crypto</strong>, <strong>sports</strong>, and <strong>telecom</strong>. Strong ownership from architecture to production.",
       actions: [
         { href: MAILTO_BASE + MAILTO_SUBJECT, label: "GET IN TOUCH", variant: "primary" },
         { href: "#highlights", label: "VIEW IMPACT", variant: "ghost" },
@@ -38,7 +37,7 @@
       stats: [
         { value: "10+", label: "YEARS EXP" },
         { value: "Go", label: "PRIMARY STACK" },
-        { value: "FX", label: "PAYMENTS & CRYPTO" },
+        { value: "Scale", label: "PAYMENTS, FRAUD & REAL-TIME SPORTS DATA PROCESSING" },
         { value: "ZA", label: "CAPE TOWN" },
       ],
     },
@@ -49,66 +48,61 @@
       { key: "AVAILABILITY", val: "Open to the right roles" },
     ],
     highlights: {
-      lead:
-        "Skimmable outcomes from my CV — each line maps to a role below. No invented metrics.",
       items: [
         {
           title: "Payments & crypto rails",
           context: "CrissCross (acquired by Stitch)",
-          detail:
-            "Cross-border payment solutions in Go; crypto exchange integrations; internal tooling for currency trades and lower transaction latency; reliability and scalability work.",
+          details: [
+            "Built integrations that enabled expansion into new regions.",
+            "Implemented a double-entry ledger for real-time visibility over company and client funds.",
+          ],
         },
         {
           title: "Remittance & FX",
           context: "Nala",
-          detail:
-            "Scalable backends for international remittance and business cross-border payments; competitive FX; work across infrastructure, backend, and integrations.",
+          details: [
+            "Enabled consumer corridors for faster, cheaper cross-border payments.",
+            "Shipped competitive FX features for business payments across multiple regions.",
+          ],
         },
         {
           title: "Fraud tooling & data pipelines",
           context: "Luno — technical lead",
-          detail:
-            "Modular data pipeline streaming GBs of data daily to S3 for analysis; real-time fraud detection and mitigation that reduced fraud incidents; led high-impact projects end-to-end.",
+          details: [
+            "Reduced fraud incidents with real-time detection tooling.",
+            "Built a data pipeline streaming GBs daily to S3 — enabling analysis that wasn't previously possible.",
+          ],
         },
         {
           title: "USSD at operator scale",
           context: "Pharos Avantgard, Pattern Matched Technologies",
-          detail:
-            "High-traffic USSD applications for MTN and Standard Bank, serving millions of users; Erlang services on Linux under tight performance constraints.",
+          details: [
+            "Served millions of MTN and Standard Bank users on high-availability USSD apps.",
+            "Delivered under tight latency constraints on operator-grade infrastructure.",
+          ],
         },
         {
           title: "Telecom product platforms",
           context: "Mira Networks",
-          detail:
-            "Re-engineered mobile subscription tooling to cut latency and simplify rollout; USSD app platform with client-side customization and minimal engineering overhead.",
+          details: [
+            "Cut feature rollout time by re-engineering subscription tooling.",
+            "Built a USSD platform that let clients self-serve without engineering involvement.",
+          ],
         },
         {
           title: "Early-stage technical lead",
           context: "Fanblock — contract",
-          detail:
-            "Technical lead in a fast-moving startup; architecture for scalable, high-performance systems; infrastructure reliability.",
+          details: [
+            "Built and iterated on an MVP letting sports fans buy digital blocks of a football pitch.",
+            "Made architecture decisions that set the foundation for scale.",
+          ],
         },
-      ],
-    },
-    orgStrip: {
-      label: "ORGANISATIONS & OPERATORS",
-      names: [
-        "CrissCross",
-        "Stitch",
-        "Fanblock",
-        "Nala",
-        "Luno",
-        "Mira Networks",
-        "Pharos Avantgard",
-        "Pattern Matched Technologies",
-        "MTN",
-        "Standard Bank",
       ],
     },
     about: {
       paragraphs: [
-        "I ship backends that survive real traffic: cross-border payments, crypto exchange integrations, fraud detection, and subscriber systems — including USSD used by millions on MTN and Standard Bank.",
-        "I care about architecture that scales, operational clarity, and code that teams can evolve without fear.",
+        "I've build payment backends — cross-border remittance, OTC crypto brokerage, FX, fraud detection, and high-availability USSD — from early-stage MVPs through to operator-scale systems.",
+        "I care about architecture that scales, operational clarity, and code that teams can ship with confidence.",
       ],
       quote:
         "“Great software scales, stays understandable, and helps teams move faster — not slower.”",
@@ -138,9 +132,10 @@
           "Develop cross-border payment solutions in Go with secure, multi-country flows and crypto.",
           "Integrate with leading crypto exchanges to broaden supported digital assets.",
           "Build internal tools that streamline currency trades and cut transaction latency.",
+          "Implemented a double-entry ledger for real-time visibility over company and client funds.",
           "Improve reliability and scalability through architecture and code quality.",
         ],
-        tags: ["Go", "React", "PostgreSQL", "Docker"],
+        tags: ["Go", "gRPC", "NextJs", "Typescript", "PostgreSQL", "Docker"],
       },
       {
         dates: "2024 · Contract",
@@ -151,17 +146,18 @@
           "Influenced architecture for scalable, high-performance backends.",
           "Maintained and improved infrastructure reliability.",
         ],
-        tags: ["Go", "React", "AWS", "GraphQL", "ScyllaDB", "Docker", "Salesforce"],
+        tags: ["Go", "AWS", "GraphQL", "ScyllaDB", "Docker", "Salesforce"],
       },
       {
         dates: "2022 — 2024",
         title: "Senior Software Engineer",
         company: "Nala",
         bullets: [
-          "Engineered scalable backends for international remittance and business cross-border payments.",
-          "Shipped features for competitive FX and end-to-end product delivery across infrastructure and integrations.",
+          "Enabled consumer corridors for faster, cheaper cross-border remittance.",
+          "Shipped competitive FX features for business payments across multiple regions.",
+          "Built integrations that reduced friction in client onboarding and payment activation.",
         ],
-        tags: ["Go", "gRPC", "MySQL", "Redshift", "Redis", "Kubernetes", "Grafana"],
+        tags: ["Go", "gRPC", "MySQL", "Redis"],
       },
       {
         dates: "2018 — 2022",
@@ -201,24 +197,15 @@
       tags: [
         { label: "Go", large: true },
         { label: "Erlang", large: true },
-        { label: "React", large: true },
+        { label: "React" },
+        { label: "TypeScript" },
         { label: "gRPC" },
         { label: "GraphQL" },
         { label: "PostgreSQL" },
-        { label: "MySQL" },
-        { label: "SQL" },
-        { label: "Cassandra" },
         { label: "ScyllaDB" },
         { label: "Redis" },
-        { label: "Redshift" },
         { label: "Docker" },
-        { label: "Kubernetes" },
         { label: "AWS" },
-        { label: "Linux" },
-        { label: "Grafana" },
-        { label: "Crypto exchanges" },
-        { label: "Payments" },
-        { label: "USSD" },
       ],
     },
     education: [
@@ -329,17 +316,14 @@
       "<h1 id=\"hero-title\" class=\"hero-name hero-enter\" style=\"--enter:2\">" +
       esc(h.name) +
       "</h1>" +
-      "<p class=\"hero-display-name hero-enter\" style=\"--enter:3\">" +
-      esc(h.displayName) +
-      "</p>" +
-      "<p class=\"hero-role-line hero-enter\" style=\"--enter:4\">" +
+      "<p class=\"hero-role-line hero-enter\" style=\"--enter:3\">" +
       esc(h.roleLine) +
       "</p>" +
-      "<p class=\"hero-slash hero-enter\" style=\"--enter:5\">//</p>" +
-      "<p class=\"hero-lead hero-enter\" style=\"--enter:6\">" +
+      "<p class=\"hero-slash hero-enter\" style=\"--enter:4\">//</p>" +
+      "<p class=\"hero-lead hero-enter\" style=\"--enter:5\">" +
       h.leadHtml +
       "</p>" +
-      "<div class=\"hero-actions hero-enter\" style=\"--enter:7\">" +
+      "<div class=\"hero-actions hero-enter\" style=\"--enter:6\">" +
       actionsHtml +
       "</div>" +
       "<div class=\"hero-stats\" role=\"list\">" +
@@ -352,7 +336,6 @@
 
   function renderHighlights() {
     var hi = RESUME.highlights;
-    var org = RESUME.orgStrip;
     var cards = hi.items
       .map(function (item) {
         return (
@@ -363,37 +346,24 @@
           "<p class=\"highlight-context\">" +
           esc(item.context) +
           "</p>" +
-          "<p class=\"highlight-detail\">" +
-          esc(item.detail) +
-          "</p>" +
+          "<ul class=\"highlight-details\">" +
+          item.details
+            .map(function (d) {
+              return "<li>" + esc(d) + "</li>";
+            })
+            .join("") +
+          "</ul>" +
           "</article>"
         );
-      })
-      .join("");
-    var orgTags = org.names
-      .map(function (n) {
-        return "<span class=\"org-tag\">" + esc(n) + "</span>";
       })
       .join("");
     return (
       "<section id=\"highlights\" class=\"section section--alt section-highlights\">" +
       "<p class=\"section-tag reveal\">// SELECTED IMPACT</p>" +
       "<h2 class=\"section-title reveal\">What I’ve actually shipped</h2>" +
-      "<p class=\"highlights-lead reveal\">" +
-      esc(hi.lead) +
-      "</p>" +
       "<div class=\"highlights-grid\">" +
       cards +
-      "</div>" +
-      "<div class=\"orgs-strip reveal\" aria-label=\"" +
-      esc(org.label) +
-      "\">" +
-      "<p class=\"orgs-strip-label\">" +
-      esc(org.label) +
-      "</p>" +
-      "<div class=\"orgs-strip-tags\">" +
-      orgTags +
-      "</div></div></section>"
+      "</div></section>"
     );
   }
 
@@ -423,8 +393,8 @@
     var a = RESUME.about;
     var paras = a.paragraphs[0]
       ? "<p>" + esc(a.paragraphs[0]) + "</p>" +
-        "<p class=\"about-quote\">" + esc(a.quote) + "</p>" +
-        "<p>" + esc(a.paragraphs[1]) + "</p>"
+      "<p class=\"about-quote\">" + esc(a.quote) + "</p>" +
+      "<p>" + esc(a.paragraphs[1]) + "</p>"
       : "";
     var pillars = a.pillars
       .map(function (p) {

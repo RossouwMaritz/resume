@@ -288,7 +288,7 @@ button:focus-visible {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
-  max-width: 36rem;
+  max-width: 44rem;
   margin: 0 auto 2rem;
 }
 
@@ -299,7 +299,7 @@ button:focus-visible {
 }
 
 .stat {
-  padding: 1rem 0.75rem;
+  padding: 1rem 1.25rem;
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -389,13 +389,13 @@ button:focus-visible {
   border-bottom: 1px solid var(--border);
 }
 
-.section--alt > .section-tag,
-.section--alt > .section-title,
-.section--alt > .timeline,
-.section--alt > .edu-grid,
-.section--alt > .highlights-lead,
-.section--alt > .highlights-grid,
-.section--alt > .orgs-strip {
+.section--alt>.section-tag,
+.section--alt>.section-title,
+.section--alt>.timeline,
+.section--alt>.edu-grid,
+.section--alt>.highlights-lead,
+.section--alt>.highlights-grid,
+.section--alt>.orgs-strip {
   max-width: var(--max);
   margin-left: auto;
   margin-right: auto;
@@ -494,11 +494,21 @@ button:focus-visible {
   margin: 0 0 0.65rem;
 }
 
-.highlight-detail {
+.highlight-details {
   margin: 0;
+  padding-left: 1.15rem;
   font-size: 0.88rem;
   line-height: 1.6;
   color: var(--text-muted);
+  list-style: disc;
+}
+
+.highlight-details li {
+  margin-bottom: 0.25rem;
+}
+
+.highlight-details li:last-child {
+  margin-bottom: 0;
 }
 
 .orgs-strip {
@@ -879,6 +889,7 @@ button:focus-visible {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -901,6 +912,7 @@ button:focus-visible {
     opacity: 0;
     transform: translateY(12px);
   }
+
   to {
     opacity: 0.72;
     transform: translateY(0);
@@ -908,10 +920,12 @@ button:focus-visible {
 }
 
 @keyframes scrollBob {
+
   0%,
   100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(8px);
   }

@@ -1,0 +1,10 @@
+# ─────────────────────────────────────────────────────────────
+# This repo is PUBLIC and publishes to GitHub Pages.
+# Anything committed here is permanent and world-readable.
+# ─────────────────────────────────────────────────────────────
+
+# Job-search working files. These state that a search is active while
+# employed, along with target compensation, notice period and roles
+# turned down — none of which should be public or visible to employers.
+CLAUDE.md
+.claude/
